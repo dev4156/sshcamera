@@ -1,6 +1,8 @@
-# SSH Camera
+# <sub><img src="assets/app-icon.png" width="30" height="30" align="top" alt=""></sub>&nbsp;SSH Camera
 
-Turn an Android phone into a motion-activated camera. SSH Camera sends PNG snapshots and MP4 clips to your own SSH server. A second Android phone or a Windows, macOS, or Linux computer can show the live view, browse recordings, and control the camera.
+Turn an Android phone into a motion-activated camera. SSH Camera sends PNG snapshots and MP4 clips to your own SSH server. By default, it encrypts snapshots, previews, and clips before upload, so the server stores them as encrypted files.
+
+Use a second Android phone or a Windows, macOS, or Linux computer to watch live, browse recordings, and control the camera.
 
 ![SSH Camera desktop client showing a live kitchen camera and recent snapshots](assets/desktop-screenshot.png)
 
