@@ -12,7 +12,7 @@ Use a second Android phone or a Windows, macOS, or Linux computer to watch live,
 
 ## What you need
 
-- **Camera phone.** An Android 14 or newer phone with a camera, a stable network connection, and a charger for long sessions.
+- **Camera phone.** A phone running Android 7.0 or later with a camera, a stable network connection, and a charger for long sessions.
 - **SSH server.** For uploads and client access, use an OpenSSH server that the camera and your clients can reach. A Linux machine on your local network works for use at home. To connect from elsewhere, use a server reachable from both networks or connect your devices through a VPN.
 - **Viewing device.** Use a second Android phone or a desktop client. You can also [enable browser access](#optional-browser-access) for devices such as an iPhone or iPad.
 
@@ -22,7 +22,7 @@ Open **Releases** on this repository's GitHub page, select the latest release, a
 
 | Device | Release asset | Requirements |
 | --- | --- | --- |
-| Android phone | `SshCamera-<version>-release.apk` | Android 14 or later |
+| Android phone | `SshCamera-<version>-release.apk` | Android 7.0 or later |
 | Windows PC (x64) | `SshCamera-<version>-windows-x64.zip` | Java is bundled |
 | Mac with Apple silicon | `SshCamera-<version>-macos-arm64.jar` | ARM64 Java 17 or later |
 | Intel Mac | `SshCamera-<version>-macos-x64.jar` | x64 Java 17 or later |
@@ -239,7 +239,7 @@ Open the HTTPS address for your camera, such as `https://camera.example.com/kitc
 
 | Symptom | What to check |
 | --- | --- |
-| Android says **App not installed** | Check that the phone runs Android 14 or newer. An installed build signed with a different key can block an update. Export settings and keep the backup password before uninstalling a previous build. |
+| Android says **App not installed** | Check that the phone runs Android 7.0 or later. An installed build signed with a different key can block an update. Export settings and keep the backup password before uninstalling a previous build. |
 | **SSH key rejected** | Check that **User** matches the server account and that the matching public key is a single entry in its `authorized_keys`. Check the file's owner and the permissions on `.ssh` and `authorized_keys`. |
 | **Cannot write to the folder** | Check the upload path shown in **Test connection** and make sure the camera account owns the folder or has permission to write to it. |
 | **Server key has changed** | Confirm the new fingerprint with the server administrator. Use **Forget server key** and reconnect after you have verified the change. Re-pair clients that still have the old key. |
